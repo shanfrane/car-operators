@@ -8,4 +8,9 @@ public class Car
         Brand = brand;
         Speed = speed;
     }
+        public static Car operator +(Car a, Car b) =>
+        new Car((a.Brand + b.Brand).ToUpper(), a.Speed + b.Speed);
+
+    public static Car operator -(Car a, Car b) =>
+        new Car((a.Brand + b.Brand).ToLower(), a.Speed - b.Speed);
 }
